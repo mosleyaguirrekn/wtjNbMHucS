@@ -1,0 +1,18 @@
+```python
+import random
+
+animals = ['cat', 'dog', 'elephant', 'lion', 'tiger']
+random_animal = random.choice(animals)
+print(f"My favorite animal is: {random_animal}")
+
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+random.shuffle(numbers)
+print(f"Shuffled numbers: {numbers}")
+
+dice_roll = random.randint(1, 6)
+print(f"Roll the dice: {dice_roll}")
+
+colors = ['red', 'blue', 'green', 'yellow']
+random_color = random.choice(colors)
+print(f"Random color: {random_color}")
+```
